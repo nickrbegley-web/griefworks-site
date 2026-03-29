@@ -9,44 +9,40 @@ type FaqItem = {
 
 const faqs: FaqItem[] = [
   {
-    question: "How do I sign up to Grief Works app?",
-    answer: "Email us at feedback@griefworkscourse.com and we'll help you!",
+    question: "Who is Grief Works for?",
+    answer:
+      "Grief Works is for anyone who is grieving the loss of a loved one, whether that loss was recent or many years ago. It is also helpful for those supporting someone through grief. Our programme is designed to meet you wherever you are in your grief journey.",
   },
   {
-    question: "How do I gift this to someone going through loss?",
-    answer: "Email us at feedback@griefworkscourse.com and we'll help you!",
+    question: "What will I get in the programme?",
+    answer:
+      "You will get 28 guided sessions with Julia Samuel MBE, 60+ tools for emotional relief, daily live meditations, weekly group meet-ups, monthly Q&A sessions with Julia, 1-to-1 live chat with qualified bereavement counsellors, morning and evening reflections, and access to a supportive private community.",
   },
   {
-    question: "Does Grief Works work on both iPhones and Android?",
-    answer: "Email us at feedback@griefworkscourse.com and we'll help you!",
+    question: "How does the programme work day to day?",
+    answer:
+      "Each day you can engage with a guided session at your own pace, join a live meditation, use the emotional relief tools whenever you need them, and connect with the community. The programme is designed to fit around your life — you can do as much or as little as feels right for you.",
   },
   {
-    question: "What if I'm not happy with my purchase?",
-    answer: "Email us at feedback@griefworkscourse.com and we'll help you!",
+    question:
+      'Will this help if I feel overwhelmed, numb, or like I am not coping "normally"?',
+    answer:
+      "Yes. There is no 'normal' way to grieve. Whether you feel overwhelmed, numb, angry, guilty, or anything else, Grief Works is designed to meet you where you are. Julia Samuel has over 35 years of experience helping people through every kind of grief response.",
   },
   {
-    question: "Is the Grief Works app free?",
-    answer: "Email us at feedback@griefworkscourse.com and we'll help you!",
+    question: "How do I gift this to someone who is going through loss?",
+    answer:
+      "You can purchase a gift subscription for someone you care about. Simply email us at feedback@griefworks.com and we will help you set up a gift membership for your loved one.",
   },
   {
-    question: "What's the definition of grief?",
-    answer: "Email us at feedback@griefworkscourse.com and we'll help you!",
+    question: "Does Grief Works work on both iPhones and Android phones?",
+    answer:
+      "Yes, Grief Works is available on both iPhone (iOS) and Android devices. You can download it from the Apple App Store or Google Play Store.",
   },
   {
-    question: "What are the stages of grief?",
-    answer: "Email us at feedback@griefworkscourse.com and we'll help you!",
-  },
-  {
-    question: "Will grief ever go away?",
-    answer: "Email us at feedback@griefworkscourse.com and we'll help you!",
-  },
-  {
-    question: "What does grief do to your body?",
-    answer: "Email us at feedback@griefworkscourse.com and we'll help you!",
-  },
-  {
-    question: "Physical symptoms of grief: Why am I unable to cry?",
-    answer: "Email us at feedback@griefworkscourse.com and we'll help you!",
+    question: "How does the 30 day money back guarantee work?",
+    answer:
+      "We want you to feel completely confident in trying Grief Works. If for any reason you are not satisfied within the first 30 days, simply email us at feedback@griefworks.com and we will issue a full refund — no questions asked.",
   },
 ];
 

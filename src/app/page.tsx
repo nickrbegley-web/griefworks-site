@@ -41,7 +41,7 @@ export default function Home() {
             <Button href="/get-support" size="lg">
               Get support now
             </Button>
-            <Button href="/meditation" variant="outline" size="lg">
+            <Button href="/first-step-to-healing" variant="outline" size="lg">
               Get Julia&rsquo;s Free First Step to Healing Meditation
             </Button>
           </div>
@@ -51,6 +51,21 @@ export default function Home() {
             &ldquo;Julia Samuel is a sort of human oxytocin, an antidote to
             despair.&rdquo;
           </blockquote>
+
+          {/* Media logos */}
+          <div className="mt-10">
+            <p className="mb-4 text-xs font-semibold uppercase tracking-wider text-warm-grey/60">
+              As seen in
+            </p>
+            <div className="flex flex-wrap items-center justify-center gap-8 text-sm font-semibold text-warm-grey/50">
+              <span>BBC</span>
+              <span>The Times</span>
+              <span>The Telegraph</span>
+              <span>ITV</span>
+              <span>independent</span>
+              <span>Time</span>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -158,16 +173,17 @@ export default function Home() {
           </h2>
           <div className="grid grid-cols-2 gap-6 md:grid-cols-4">
             {[
-              "UK\u2019s largest bereavement charity",
-              "UK\u2019s leading authority on counselling",
-              "UK government\u2019s workforce",
-              "A leading mental health charity",
+              { name: "Cruse", description: "UK\u2019s largest bereavement charity" },
+              { name: "bacp", description: "UK\u2019s leading authority on counselling" },
+              { name: "Civil Service", description: "UK government\u2019s workforce" },
+              { name: "Mind", description: "A leading mental health charity" },
             ].map((org) => (
               <div
-                key={org}
-                className="flex items-center justify-center rounded-xl border border-warm-grey/15 bg-white px-6 py-8 text-center text-sm font-medium text-warm-grey shadow-sm"
+                key={org.name}
+                className="flex flex-col items-center justify-center rounded-xl border border-warm-grey/15 bg-white px-6 py-8 text-center shadow-sm"
               >
-                {org}
+                <span className="text-lg font-bold text-dark-text">{org.name}</span>
+                <span className="mt-1 text-xs text-warm-grey">{org.description}</span>
               </div>
             ))}
           </div>
@@ -476,11 +492,12 @@ export default function Home() {
       <section className="bg-sage/10 px-6 py-20 md:px-12 lg:px-20">
         <div className="mx-auto max-w-2xl text-center">
           <h2 className="mb-4 font-heading text-3xl font-bold text-dark-text md:text-4xl">
-            Stay connected
+            Take your first step towards healing
           </h2>
           <p className="mb-8 text-lg leading-relaxed text-warm-grey">
-            Subscribe to the Grief Works newsletter for guidance, resources, and
-            stories of hope delivered straight to your inbox.
+            Receive Julia&rsquo;s free powerful practice that has helped
+            thousands begin their healing journey. Plus, receive gentle weekly
+            advice and support.
           </p>
           <form className="flex flex-col gap-3 sm:flex-row">
             <label htmlFor="newsletter-email" className="sr-only">

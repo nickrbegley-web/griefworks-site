@@ -84,48 +84,175 @@ export default function GetSupportPage() {
   return (
     <div className="bg-cream">
       {/* Hero */}
-      <section className="px-4 py-20 text-center sm:px-6 sm:py-28 lg:px-8">
-        <div className="mx-auto max-w-3xl">
-          <h1 className="font-heading text-3xl font-semibold leading-tight text-dark-text sm:text-4xl lg:text-5xl">
-            We&apos;re here for you. You don&apos;t need to go through this
-            alone.
-          </h1>
-          <div className="mt-8 flex flex-col items-center gap-4">
-            <Button href="#pricing" size="lg">
-              Try Now
-            </Button>
-            <p className="text-sm text-warm-grey">
-              30-day money-back guarantee
-            </p>
+      <section className="px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
+        <div className="mx-auto max-w-5xl">
+          <div className="grid items-center gap-10 md:grid-cols-2">
+            <div>
+              <p className="text-sm text-warm-grey">
+                We&apos;ve so sorry your partner died.
+              </p>
+              <h1 className="mt-3 font-heading text-3xl font-semibold leading-tight text-dark-text sm:text-4xl lg:text-5xl">
+                We&apos;re here for you. You don&apos;t need to go through this
+                alone.
+              </h1>
+              <p className="mt-4 leading-relaxed text-warm-grey">
+                We believe you should get your love, your traditions, and your
+                place in life with those who share your grief, so you don&apos;t
+                have to feel so alone and invisible. And we&apos;re here to
+                support you through this.
+              </p>
+              <div className="mt-8 flex flex-col items-start gap-4">
+                <Button href="#pricing" size="lg">
+                  Try Now
+                </Button>
+                <p className="text-sm text-warm-grey">
+                  30-day money-back guarantee
+                </p>
+              </div>
+            </div>
+            {/* Hero image placeholder */}
+            <div className="flex aspect-[4/5] items-center justify-center rounded-2xl bg-warm-grey/10">
+              <span className="text-sm text-warm-grey">Photo of Julia</span>
+            </div>
           </div>
+        </div>
+      </section>
+
+      {/* App Store Reviews */}
+      <section className="bg-white px-4 py-12 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-5xl">
+          <p className="mb-6 text-center text-sm font-medium text-dark-text">
+            Multiple awards from Apple
+          </p>
+          <div className="grid gap-6 sm:grid-cols-3">
+            {[
+              {
+                stars: 5,
+                title: "Deeply Comforting",
+                text: "My husband's grief was overwhelming. He's only on the 3rd of 12 chapters. I told him to stop and go back to chapter 1. He sighed with relief. Could barely read it initially, and should I've insisted. Over time he has told me of several insights into his situation that I've had it not been for Grief Works.",
+                author: "Sara",
+              },
+              {
+                stars: 5,
+                title: "From Despair to Hope",
+                text: "After my mum of 25 years died last year, I felt hopeless. I went from despair to hope, learning to cope with grief. Moving from dark moments to healing through soothing moments. Beautiful.",
+                author: "Mary",
+              },
+            ].map((review) => (
+              <div
+                key={review.title}
+                className="rounded-xl border border-warm-grey/15 bg-cream p-6"
+              >
+                <div className="mb-2 flex gap-0.5">
+                  {Array.from({ length: review.stars }).map((_, i) => (
+                    <svg
+                      key={i}
+                      className="h-4 w-4 text-accent-gold"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                    </svg>
+                  ))}
+                </div>
+                <h3 className="font-semibold text-dark-text">{review.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-warm-grey">
+                  {review.text}
+                </p>
+                <p className="mt-3 text-xs text-warm-grey">{review.author}</p>
+              </div>
+            ))}
+            <div className="flex flex-col items-center justify-center rounded-xl border border-warm-grey/15 bg-cream p-6 text-center">
+              <div className="flex gap-0.5">
+                {Array.from({ length: 5 }).map((_, i) => (
+                  <svg
+                    key={i}
+                    className="h-5 w-5 text-accent-gold"
+                    fill="currentColor"
+                    viewBox="0 0 20 20"
+                  >
+                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                  </svg>
+                ))}
+              </div>
+              <p className="mt-2 text-lg font-bold text-dark-text">
+                3,000+ Reviews
+              </p>
+              <p className="text-sm text-warm-grey">Incredible Support</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Long Testimonial */}
+      <section className="px-4 py-12 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-3xl text-center">
+          <blockquote className="text-lg italic leading-relaxed text-dark-text">
+            &ldquo;You helped me after my husband died. I was so very lost. I
+            was stuck in a bottomless pit of despair. Suddenly, I did not feel
+            so terribly alone. Every night, I sat in bed listening to each
+            day&apos;s &lsquo;lessons&rsquo;. You were my safe and reassuring
+            guide. You have given me strength. Thank you from the bottom of my
+            heart.&rdquo;
+          </blockquote>
+          <p className="mt-4 text-sm font-medium text-sage">&mdash; Christa</p>
         </div>
       </section>
 
       {/* About Julia */}
       <section className="bg-white px-4 py-16 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-4xl text-center">
-          <h2 className="font-heading text-2xl font-semibold text-dark-text sm:text-3xl">
-            Julia Samuel MBE, has experience you can trust
-          </h2>
-          <ul className="mt-8 flex flex-wrap justify-center gap-4">
-            {aboutCredentials.map((item) => (
-              <li
-                key={item}
-                className="rounded-full border border-sage/30 bg-sage/5 px-5 py-2 text-sm font-medium text-sage"
-              >
-                {item}
-              </li>
-            ))}
-          </ul>
+        <div className="mx-auto max-w-5xl">
+          <div className="grid items-center gap-10 md:grid-cols-2">
+            {/* Photo placeholder */}
+            <div className="flex aspect-[4/5] items-center justify-center rounded-2xl bg-warm-grey/10">
+              <span className="text-sm text-warm-grey">Photo of Julia</span>
+            </div>
+            <div>
+              <h2 className="font-heading text-2xl font-semibold text-dark-text sm:text-3xl">
+                Julia Samuel MBE, has experience you can trust
+              </h2>
+              <p className="mt-4 text-warm-grey">
+                She is one of the world&apos;s most respected grief psychotherapists
+                with 35 years of experience.
+              </p>
+              <ul className="mt-6 space-y-3">
+                {aboutCredentials.map((item) => (
+                  <li
+                    key={item}
+                    className="flex items-start gap-3 text-warm-grey"
+                  >
+                    <svg
+                      className="mt-0.5 h-5 w-5 shrink-0 text-sage"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                      strokeWidth={2}
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        d="M5 13l4 4L19 7"
+                      />
+                    </svg>
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
         </div>
       </section>
 
       {/* Support Types */}
       <section className="px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-5xl">
-          <h2 className="mb-12 text-center font-heading text-2xl font-semibold text-dark-text sm:text-3xl">
-            Two paths to support your healing
+          <h2 className="mb-4 text-center font-heading text-2xl font-semibold text-dark-text sm:text-3xl">
+            We want to make sure your support matches your needs
           </h2>
+          <p className="mb-12 text-center text-warm-grey">
+            Whether you want only live connection, self-paced sessions, interest-driven tools and counselling,
+            or a caring community, our support mirrors your needs, right where you&apos;re at.
+          </p>
           <div className="grid gap-8 md:grid-cols-2">
             {/* Self-Paced */}
             <div className="rounded-2xl border border-warm-grey/15 bg-white p-8 shadow-sm">
@@ -202,11 +329,67 @@ export default function GetSupportPage() {
         </div>
       </section>
 
+      {/* In Their Own Words - Testimonials */}
+      <section className="px-4 py-16 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-5xl">
+          <h2 className="mb-4 text-center font-heading text-2xl font-semibold text-dark-text sm:text-3xl">
+            In their own words
+          </h2>
+          <p className="mb-10 text-center text-warm-grey">
+            I hear from others sharing in their healing journey every day. Here are some of the most
+            powerful things people have shared with me.
+          </p>
+          <div className="grid gap-6 sm:grid-cols-3">
+            {[
+              {
+                quote:
+                  "Losing my husband left me lost. Julia, Nick and the community became true companions through it. No emotion was too much, too intense, too overwhelming.",
+                author: "Pat",
+              },
+              {
+                quote:
+                  "I lost my mum so I've lain here, grief stricken at turning 50 without my gorgeous mum. I guess I'm in shock, as perhaps that's the only feeling I've had in the 6 months.",
+                author: "Libby",
+              },
+              {
+                quote:
+                  "I came to this life is like, I was lost without you. I used to live Grief Works again. It's given me real comfort, strength, and the light's never been dimmer, and the days.",
+                author: "Edna",
+              },
+            ].map((t) => (
+              <blockquote
+                key={t.author}
+                className="rounded-2xl border border-warm-grey/15 bg-white p-6 shadow-sm"
+              >
+                <div className="mb-3 flex gap-0.5">
+                  {Array.from({ length: 5 }).map((_, i) => (
+                    <svg
+                      key={i}
+                      className="h-4 w-4 text-accent-gold"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                    </svg>
+                  ))}
+                </div>
+                <p className="text-sm italic leading-relaxed text-dark-text">
+                  &ldquo;{t.quote}&rdquo;
+                </p>
+                <p className="mt-3 text-xs font-medium text-sage">
+                  &mdash; {t.author}
+                </p>
+              </blockquote>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Value Comparison Table */}
       <section className="px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-3xl">
           <h2 className="mb-10 text-center font-heading text-2xl font-semibold text-dark-text sm:text-3xl">
-            Everything you need for healing in one place
+            Everything you need to heal, all in one supportive place
           </h2>
           <div className="overflow-hidden rounded-2xl border border-warm-grey/15 bg-white">
             <table className="w-full text-left">
@@ -292,7 +475,7 @@ export default function GetSupportPage() {
       <section className="px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-4xl">
           <h2 className="mb-12 text-center font-heading text-2xl font-semibold text-dark-text sm:text-3xl">
-            Our 30-Day Money-Back Guarantee
+            Try Risk-free with 30-Day Money-Back Guarantee
           </h2>
           <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
             {guaranteeSteps.map((s) => (
@@ -313,7 +496,7 @@ export default function GetSupportPage() {
       </section>
 
       {/* FAQ */}
-      <section className="bg-white px-4 py-16 sm:px-6 lg:px-8">
+      <section id="faq" className="bg-white px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-3xl">
           <h2 className="mb-10 text-center font-heading text-2xl font-semibold text-dark-text sm:text-3xl">
             Frequently Asked Questions
@@ -337,7 +520,7 @@ export default function GetSupportPage() {
           >
             Terms of Service
           </Link>
-          <p>&copy; 2025 Grief Works</p>
+          <p>&copy; 2026 Grief Works</p>
         </div>
       </section>
     </div>

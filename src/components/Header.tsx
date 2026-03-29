@@ -5,10 +5,9 @@ import Link from "next/link";
 import Button from "@/components/Button";
 
 const navLinks = [
-  { label: "How it works", href: "/how-it-works" },
-  { label: "Live Sessions", href: "/live-sessions" },
+  { label: "First Step to Healing", href: "/first-step-to-healing" },
+  { label: "Live Sessions", href: "/free-live-sessions" },
   { label: "Resources", href: "/resources" },
-  { label: "About us", href: "/about" },
 ];
 
 export default function Header() {
@@ -16,13 +15,20 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-warm-grey/10 bg-cream/95 backdrop-blur-sm">
+      {/* Announcement banner */}
+      <div className="bg-sage py-2 text-center text-sm font-medium text-white">
+        Try Risk Free · Money Back Guarantee
+      </div>
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
         {/* Logo */}
         <Link
           href="/"
-          className="font-heading text-xl tracking-wide text-dark-text sm:text-2xl"
+          className="flex items-center gap-2 font-heading text-xl tracking-wide text-dark-text sm:text-2xl"
         >
-          GRIEF WORKS
+          {/* Logo icon */}
+          <span className="flex h-8 w-8 items-center justify-center rounded-full bg-accent-gold text-sm font-bold text-white">G</span>
+          <span>GRIEF WORKS</span>
+          <span className="text-xs font-normal text-warm-grey">by illume</span>
         </Link>
 
         {/* Desktop navigation */}
@@ -40,8 +46,8 @@ export default function Header() {
 
         {/* Desktop CTA */}
         <div className="hidden md:block">
-          <Button href="/get-support" size="sm">
-            Get Support
+          <Button href="/get-support" size="sm" variant="outline">
+            Get support now
           </Button>
         </div>
 
